@@ -1,0 +1,305 @@
+{
+  "sessions": {
+    "demo_session_001": {
+      "meta": {
+        "sessionId": "demo_session_001",
+        "status": "ended",
+        "customerName": "Rahul Sharma",
+        "language": "hi",
+        "startTime": "2026-05-30T16:48:00.000Z",
+        "endTime": "2026-05-30T16:53:00.000Z",
+        "lastLatencyMs": 1240
+      },
+      "transcript": {
+        "t1": {
+          "id": "t1",
+          "role": "agent",
+          "text": "Namaste Rahul! Main aapki loan application mein madad karunga. Aap kis tarah ki loan chahte hain?",
+          "timestamp": "2026-05-30T16:48:00.000Z",
+          "language": "hi",
+          "sentiment": "positive"
+        },
+        "t2": {
+          "id": "t2",
+          "role": "customer",
+          "text": "Haan, mujhe 5 lakh ka personal loan chahiye ghar renovation ke liye.",
+          "timestamp": "2026-05-30T16:48:30.000Z",
+          "language": "hi",
+          "sentiment": "positive"
+        },
+        "t3": {
+          "id": "t3",
+          "role": "agent",
+          "text": "Bilkul, main aapki madad karunga. Pehle kuch basic details chahiye. Aapki monthly income kya hai?",
+          "timestamp": "2026-05-30T16:49:00.000Z",
+          "language": "hi",
+          "sentiment": "neutral"
+        },
+        "t4": {
+          "id": "t4",
+          "role": "customer",
+          "text": "Around 85,000 per month from my salary.",
+          "timestamp": "2026-05-30T16:49:30.000Z",
+          "language": "en",
+          "sentiment": "neutral",
+          "sttConfidence": 0.91
+        },
+        "t5": {
+          "id": "t5",
+          "role": "agent",
+          "text": "Great! Do you have any existing loans or EMIs?",
+          "timestamp": "2026-05-30T16:50:00.000Z",
+          "language": "en",
+          "sentiment": "neutral"
+        },
+        "t6": {
+          "id": "t6",
+          "role": "customer",
+          "text": "Yes, one car loan — about 12,000 per month.",
+          "timestamp": "2026-05-30T16:50:30.000Z",
+          "language": "en",
+          "sentiment": "neutral"
+        },
+        "t7": {
+          "id": "t7",
+          "role": "agent",
+          "text": "Understood. What's the purpose of this loan?",
+          "timestamp": "2026-05-30T16:51:00.000Z",
+          "language": "en",
+          "sentiment": "neutral"
+        },
+        "t8": {
+          "id": "t8",
+          "role": "customer",
+          "text": "Home renovation - kitchen and bathroom remodeling.",
+          "timestamp": "2026-05-30T16:51:30.000Z",
+          "language": "en",
+          "sentiment": "positive"
+        },
+        "t9": {
+          "id": "t9",
+          "role": "agent",
+          "text": "Perfect. I'll need to access your bank statements through Account Aggregator. May I have your consent?",
+          "timestamp": "2026-05-30T16:52:00.000Z",
+          "language": "en",
+          "sentiment": "neutral"
+        },
+        "t10": {
+          "id": "t10",
+          "role": "customer",
+          "text": "Haan, mujhe allow hai. You can proceed.",
+          "timestamp": "2026-05-30T16:52:30.000Z",
+          "language": "hi",
+          "sentiment": "positive"
+        },
+        "t11": {
+          "id": "t11",
+          "role": "agent",
+          "text": "Thank you! I've analyzed your profile and I have good news. You're approved for ₹5,00,000 at 8.83% for 36 months.",
+          "timestamp": "2026-05-30T16:52:48.000Z",
+          "language": "en",
+          "sentiment": "positive"
+        }
+      },
+      "trustScore": {
+        "value": 742,
+        "tier": "B",
+        "history": [
+          {"t": "0:00", "value": 580},
+          {"t": "0:45", "value": 612},
+          {"t": "1:30", "value": 655},
+          {"t": "2:15", "value": 688},
+          {"t": "3:00", "value": 720},
+          {"t": "4:10", "value": 742}
+        ],
+        "breakdown": [
+          {"factor": "Bureau Score", "weight": 0.3, "contribution": 210},
+          {"factor": "Income Verified", "weight": 0.15, "contribution": 96},
+          {"factor": "Voice Stress (VSI)", "weight": 0.2, "contribution": -38},
+          {"factor": "AA Cashflow Stable", "weight": 0.1, "contribution": 64},
+          {"factor": "Existing EMI Ratio", "weight": 0.15, "contribution": -42},
+          {"factor": "Geo Match", "weight": 0.1, "contribution": 52}
+        ]
+      },
+      "fraud": {
+        "geo": {
+          "score": 0.08,
+          "status": "ok",
+          "detail": "IP matches Pune city, consistent location"
+        },
+        "voice": {
+          "vsi": 1.2,
+          "status": "ok",
+          "detail": "Normal stress levels, voice pattern stable"
+        },
+        "face": {
+          "score": 0.15,
+          "status": "ok",
+          "detail": "Single person detected, face verified"
+        },
+        "graph": {
+          "ringScore": 0.05,
+          "status": "ok",
+          "detail": "No linked fraud accounts in social graph"
+        },
+        "combined": 0.12
+      },
+      "collectedFields": {
+        "fullName": {
+          "value": "Rahul Sharma",
+          "confidence": 0.97,
+          "capturedAtTurn": 1
+        },
+        "monthlyIncome": {
+          "value": "₹85,000",
+          "confidence": 0.91,
+          "capturedAtTurn": 4
+        },
+        "loanAmount": {
+          "value": "₹5,00,000",
+          "confidence": 0.95,
+          "capturedAtTurn": 2
+        },
+        "loanPurpose": {
+          "value": "Home Renovation",
+          "confidence": 0.93,
+          "capturedAtTurn": 8
+        },
+        "employmentType": {
+          "value": "Salaried",
+          "confidence": 0.88,
+          "capturedAtTurn": 4
+        },
+        "existingEMIs": {
+          "value": "₹12,000/mo",
+          "confidence": 0.9,
+          "capturedAtTurn": 6
+        },
+        "desiredTenure": {
+          "value": "36 months",
+          "confidence": 0.85,
+          "capturedAtTurn": 11
+        },
+        "panLast4": {
+          "value": "7821",
+          "confidence": 0.92,
+          "capturedAtTurn": 9
+        },
+        "city": {
+          "value": "Pune",
+          "confidence": 0.94,
+          "capturedAtTurn": 1
+        }
+      },
+      "consent": {
+        "state": "granted",
+        "verbatim": "Haan, mujhe allow hai",
+        "transitions": [
+          {
+            "from": "none",
+            "to": "disclosed",
+            "t": "2026-05-30T16:49:30.000Z",
+            "hash": "a91f3c"
+          },
+          {
+            "from": "disclosed",
+            "to": "requested",
+            "t": "2026-05-30T16:51:30.000Z",
+            "hash": "b84e1a"
+          },
+          {
+            "from": "requested",
+            "to": "granted",
+            "t": "2026-05-30T16:52:30.000Z",
+            "hash": "c72d9f"
+          }
+        ]
+      },
+      "auditLog": {
+        "a1": {
+          "id": "a1",
+          "t": "2026-05-30T16:48:00.000Z",
+          "actor": "conversation",
+          "event": "Session started",
+          "detail": "Persona: salaried_good, Lang: hi",
+          "hash": "d1a4b2"
+        },
+        "a2": {
+          "id": "a2",
+          "t": "2026-05-30T16:48:12.000Z",
+          "actor": "fraud",
+          "event": "Geo check passed",
+          "detail": "IP → Pune, score 0.08",
+          "hash": "e3c8f1"
+        },
+        "a3": {
+          "id": "a3",
+          "t": "2026-05-30T16:49:30.000Z",
+          "actor": "risk",
+          "event": "Trust updated 612 → 688",
+          "detail": "Income confidence 0.91 applied",
+          "hash": "f7b3a9"
+        },
+        "a4": {
+          "id": "a4",
+          "t": "2026-05-30T16:50:30.000Z",
+          "actor": "fraud",
+          "event": "Voice stress check passed",
+          "detail": "VSI 1.2σ - normal range",
+          "hash": "g2d5c3"
+        },
+        "a5": {
+          "id": "a5",
+          "t": "2026-05-30T16:52:30.000Z",
+          "actor": "compliance",
+          "event": "Consent GRANTED",
+          "detail": "Verbatim captured, hash chain valid",
+          "hash": "h8e1f4"
+        },
+        "a6": {
+          "id": "a6",
+          "t": "2026-05-30T16:52:18.000Z",
+          "actor": "policy",
+          "event": "EMI cap rule applied",
+          "detail": "Max EMI = 40% NMI = ₹34,000",
+          "hash": "i5a7b6"
+        },
+        "a7": {
+          "id": "a7",
+          "t": "2026-05-30T16:52:48.000Z",
+          "actor": "risk",
+          "event": "Loan offer generated",
+          "detail": "Amount: ₹5,00,000 @ 8.83% for 36mo",
+          "hash": "j9c2e5"
+        },
+        "a8": {
+          "id": "a8",
+          "t": "2026-05-30T16:53:00.000Z",
+          "actor": "compliance",
+          "event": "KFS generated",
+          "detail": "Document ready for customer acceptance",
+          "hash": "k3f8a1"
+        }
+      },
+      "offer": {
+        "approved": true,
+        "loanType": "Personal Loan",
+        "approvedAmount": 500000,
+        "interestRate": 8.83,
+        "tenureMonths": 36,
+        "emiAmount": 15900,
+        "reasoning": "Approved based on strong income verification (₹85k/mo), stable AA cashflow patterns, and bureau score of 742. Existing EMI ratio (14%) well within policy limits. CLV discount applied for relationship potential.",
+        "accepted": false,
+        "kfsSentAt": null,
+        "derivation": {
+          "repoRate": 6.5,
+          "spread": 2.5,
+          "riskPremium": 0.88,
+          "clvDiscount": -1.05,
+          "nirfDiscount": 0,
+          "formula": "6.5 + 2.5 + 0.88 − 1.05 = 8.83%"
+        }
+      }
+    }
+  }
+}
